@@ -1,4 +1,4 @@
-# Mini-Amazon-Clone-HTML-CSS-Project-
+# Mini-Amazon-Clone
 This project is a simple Amazon-style product showcase webpage built using HTML and CSS.
 It displays a collection of fashion items (both men’s and women’s wear) in a clean grid layout. Each product card includes an image, title, and a “See more” link for details.
 
